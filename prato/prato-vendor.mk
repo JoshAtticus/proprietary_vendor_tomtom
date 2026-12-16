@@ -10,6 +10,7 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/lib/liboverlay.so:system/lib/liboverlay.so \
     vendor/tomtom/prato/proprietary/lib/libqdMetaData.so:system/lib/libqdMetaData.so \
     vendor/tomtom/prato/proprietary/lib/libqdutils.so:system/lib/libqdutils.so \
+    vendor/tomtom/prato/proprietary/lib/libstlport.so:system/lib/libstlport.so \
     vendor/tomtom/prato/proprietary/lib/libqservice.so:system/lib/libqservice.so \
     vendor/tomtom/prato/proprietary/lib/libtinycompress.so:system/lib/libtinycompress.so \
     vendor/tomtom/prato/proprietary/lib/libxml2.so:system/lib/libxml2.so \
@@ -20,7 +21,6 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/lib/hw/hwcomposer.prato.so:system/lib/hw/hwcomposer.prato.so \
     vendor/tomtom/prato/proprietary/lib/hw/lights.prato.so:system/lib/hw/lights.prato.so \
     vendor/tomtom/prato/proprietary/lib/hw/memtrack.prato.so:system/lib/hw/memtrack.prato.so \
-    vendor/tomtom/prato/proprietary/lib/hw/power.tomtom.so:system/lib/hw/power.tomtom.so \
     vendor/tomtom/prato/proprietary/lib/hw/sensors.prato.so:system/lib/hw/sensors.prato.so \
     vendor/tomtom/prato/proprietary/lib/egl/egl.cfg:system/lib/egl/egl.cfg \
     vendor/tomtom/prato/proprietary/lib/modules/ansi_cprng.ko:system/lib/modules/ansi_cprng.ko \
@@ -65,7 +65,6 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/etc/init.tomtom.bt.sh:system/etc/init.tomtom.bt.sh \
     vendor/tomtom/prato/proprietary/etc/init.tomtom.post_boot.sh:system/etc/init.tomtom.post_boot.sh \
     vendor/tomtom/prato/proprietary/etc/izat.conf:system/etc/izat.conf \
-    vendor/tomtom/prato/proprietary/etc/media_profiles.xml:system/etc/media_profiles.xml \
     vendor/tomtom/prato/proprietary/etc/mixer_paths.xml:system/etc/mixer_paths.xml \
     vendor/tomtom/prato/proprietary/etc/mixer_paths_msm8909_pm8916.xml:system/etc/mixer_paths_msm8909_pm8916.xml \
     vendor/tomtom/prato/proprietary/etc/mixer_paths_prato_5in.xml:system/etc/mixer_paths_prato_5in.xml \
@@ -233,7 +232,6 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/vendor/lib/libmm-qdcm.so:system/vendor/lib/libmm-qdcm.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libnative_audio_latency_jni.so:system/vendor/lib/libnative_audio_latency_jni.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libnetmgr.so:system/vendor/lib/libnetmgr.so \
-    vendor/tomtom/prato/proprietary/vendor/lib/libperipheral_client.so:system/vendor/lib/libperipheral_client.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libqcci_legacy.so:system/vendor/lib/libqcci_legacy.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libqct_resampler.so:system/vendor/lib/libqct_resampler.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libqdi.so:system/vendor/lib/libqdi.so \
@@ -275,3 +273,5 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/vendor/lib/soundfx/libqcreverb.so:system/vendor/lib/soundfx/libqcreverb.so \
     vendor/tomtom/prato/proprietary/vendor/lib/soundfx/libqcvirt.so:system/vendor/lib/soundfx/libqcvirt.so \
     vendor/tomtom/prato/proprietary/vendor/bin/slim_ap_daemon:system/vendor/bin/slim_ap_daemon
+
+PRODUCT_COPY_FILES += vendor/tomtom/prato/proprietary/lib/libbt-vendor.so:system/lib/libbt-vendor.so
