@@ -45,6 +45,7 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/lib/modules/test-iosched.ko:system/lib/modules/test-iosched.ko \
     vendor/tomtom/prato/proprietary/lib/modules/wlan.ko:system/lib/modules/wlan.ko \
     vendor/tomtom/prato/proprietary/lib/modules/pronto/pronto_wlan.ko:system/lib/modules/pronto/pronto_wlan.ko \
+    vendor/tomtom/prato/proprietary/lib/modules/pronto/pronto_wlan_2017.ko:system/lib/modules/pronto/pronto_wlan_2017.ko \
     vendor/tomtom/prato/proprietary/bin/audiod:system/bin/audiod \
     vendor/tomtom/prato/proprietary/bin/btnvtool:system/bin/btnvtool \
     vendor/tomtom/prato/proprietary/bin/hci_qcomm_init:system/bin/hci_qcomm_init \
