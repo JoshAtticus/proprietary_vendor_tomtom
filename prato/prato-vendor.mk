@@ -13,7 +13,6 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/lib/libstlport.so:system/lib/libstlport.so \
     vendor/tomtom/prato/proprietary/lib/libqservice.so:system/lib/libqservice.so \
     vendor/tomtom/prato/proprietary/lib/libtinycompress.so:system/lib/libtinycompress.so \
-    vendor/tomtom/prato/proprietary/lib/libxml2.so:system/lib/libxml2.so \
     vendor/tomtom/prato/proprietary/lib/hw/audio.primary.prato.so:system/lib/hw/audio.primary.prato.so \
     vendor/tomtom/prato/proprietary/lib/hw/copybit.prato.so:system/lib/hw/copybit.prato.so \
     vendor/tomtom/prato/proprietary/lib/hw/gps.default.so:system/lib/hw/gps.default.so \
@@ -190,7 +189,6 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/vendor/lib/libFlacSwDec.so:system/vendor/lib/libFlacSwDec.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libI420colorconvert.so:system/vendor/lib/libI420colorconvert.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libOpenCL.so:system/vendor/lib/libOpenCL.so \
-    vendor/tomtom/prato/proprietary/vendor/lib/libRSDriver_adreno.so:system/vendor/lib/libRSDriver_adreno.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libSubSystemShutdown.so:system/vendor/lib/libSubSystemShutdown.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libTimeService.so:system/vendor/lib/libTimeService.so \
     vendor/tomtom/prato/proprietary/vendor/lib/libacdb-fts.so:system/vendor/lib/libacdb-fts.so \
@@ -268,7 +266,6 @@ PRODUCT_COPY_FILES += \
     vendor/tomtom/prato/proprietary/vendor/lib/egl/libGLESv1_CM_adreno.so:system/vendor/lib/egl/libGLESv1_CM_adreno.so \
     vendor/tomtom/prato/proprietary/vendor/lib/egl/libGLESv2_adreno.so:system/vendor/lib/egl/libGLESv2_adreno.so \
     vendor/tomtom/prato/proprietary/vendor/lib/egl/libq3dtools_adreno.so:system/vendor/lib/egl/libq3dtools_adreno.so \
-    vendor/tomtom/prato/proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so:system/vendor/lib/mediadrm/libdrmclearkeyplugin.so \
     vendor/tomtom/prato/proprietary/vendor/lib/soundfx/libqcbassboost.so:system/vendor/lib/soundfx/libqcbassboost.so \
     vendor/tomtom/prato/proprietary/vendor/lib/soundfx/libqcreverb.so:system/vendor/lib/soundfx/libqcreverb.so \
     vendor/tomtom/prato/proprietary/vendor/lib/soundfx/libqcvirt.so:system/vendor/lib/soundfx/libqcvirt.so \
